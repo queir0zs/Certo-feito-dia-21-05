@@ -1,0 +1,14 @@
+@startsalt
+{
+{T
++ <b>Etapa</b> | <b>Origem</b> | <b>Ação</b> | <b>Resultado</b>
++ 1 | Usuário | Digita objetivo no chat | Exemplo: quero ganhar massa
++ 2 | Flutter | Envia mensagem para o serviço de IA | Requisição HTTP local
++ 3 | Backend Dart | Recebe a pergunta na porta 3001 | Valida entrada do usuário
++ 4 | Backend Dart | Lê OPENAI_API_KEY no .env | Chave não fica exposta no app
++ 5 | OpenAI API | Gera resposta com base no prompt | Sugestão de suplementos
++ 6 | Backend Dart | Devolve resposta ao Flutter | JSON com texto da IA
++ 7 | Flutter | Mostra resposta no chat | Cliente recebe recomendação
+}
+}
+@endsalt

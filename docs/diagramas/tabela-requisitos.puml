@@ -1,0 +1,15 @@
+@startsalt
+{
+{T
++ <b>ID</b> | <b>Requisito funcional</b> | <b>Descrição no Muscleway</b> | <b>Prioridade</b>
++ RF01 | Login de usuário | Permitir que o cliente entre no aplicativo com e-mail e senha | Alta
++ RF02 | Cadastro de usuário | Permitir criação de conta para novos clientes | Alta
++ RF03 | Catálogo de produtos | Mostrar suplementos disponíveis com nome, imagem, categoria e preço | Alta
++ RF04 | Busca e filtros | Filtrar produtos por categoria ou texto pesquisado | Média
++ RF05 | Detalhes do produto | Exibir descrição, preço e informações do suplemento selecionado | Alta
++ RF06 | Carrinho de compras | Adicionar produtos ao carrinho e calcular total da compra | Alta
++ RF07 | Consultor IA | Recomendar suplementos conforme objetivo informado pelo usuário | Alta
++ RF08 | Backend IA seguro | Manter a chave da OpenAI no backend, fora do app Flutter | Alta
+}
+}
+@endsalt

@@ -1,0 +1,15 @@
+@startsalt
+{
+{T
++ <b>ID</b> | <b>Requisito não funcional</b> | <b>Aplicação no projeto</b>
++ RNF01 | Usabilidade | Interface visual escura, moderna e com botões claros para compra
++ RNF02 | Segurança | A chave da API fica no arquivo .env do backend, não no Flutter
++ RNF03 | Manutenibilidade | Separação entre telas, serviços, modelos, banco e widgets
++ RNF04 | Performance | App carrega produtos locais rapidamente e usa chamadas HTTP só para IA
++ RNF05 | Portabilidade | Projeto pode rodar em Android Emulator com Flutter
++ RNF06 | Disponibilidade local | Backend Dart roda localmente na porta 3001
++ RNF07 | Clareza visual | Uso de azul bebê como cor principal e cards com boa leitura
++ RNF08 | Evolução futura | Estrutura permite trocar dados locais por API real futuramente
+}
+}
+@endsalt

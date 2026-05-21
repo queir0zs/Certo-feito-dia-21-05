@@ -1,0 +1,14 @@
+@startsalt
+{
+{T
++ <b>Entidade</b> | <b>Principais campos</b> | <b>Responsabilidade</b>
++ Usuário | id, nome, email, senha | Representa o cliente cadastrado no app
++ Produto | id, nome, preço, categoria, descrição, imagem | Representa suplementos vendidos no catálogo
++ CarrinhoItem | produto, quantidade, subtotal | Controla itens adicionados ao carrinho
++ MensagemChat | texto, autor, data | Representa conversa entre usuário e consultor IA
++ IAService | endpoint, prompt, resposta | Comunicação do Flutter com backend de IA
++ BackendIA | OPENAI_API_KEY, modelo, porta | Faz a chamada real para a API da OpenAI
++ DatabaseHelper | conexão, tabelas, consultas | Controla persistência local com SQLite
+}
+}
+@endsalt

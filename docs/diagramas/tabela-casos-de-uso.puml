@@ -1,0 +1,15 @@
+@startsalt
+{
+{T
++ <b>Caso de uso</b> | <b>Ator</b> | <b>Fluxo principal</b> | <b>Resultado esperado</b>
++ Fazer login | Cliente | Informa e-mail e senha | Entra na home do app
++ Criar conta | Cliente | Preenche nome, e-mail e senha | Usuário salvo no banco local
++ Ver produtos | Cliente | Acessa a tela inicial | Lista de suplementos aparece
++ Filtrar produtos | Cliente | Escolhe categoria ou pesquisa texto | Catálogo mostra itens relacionados
++ Ver detalhes | Cliente | Toca em um produto | Tela mostra detalhes do suplemento
++ Adicionar ao carrinho | Cliente | Toca em adicionar | Produto entra direto no carrinho
++ Consultar IA | Cliente | Escreve objetivo no chat | IA sugere suplementos do catálogo
++ Finalizar avaliação | Professor | Analisa app e documentação | Entende a proposta do projeto
+}
+}
+@endsalt

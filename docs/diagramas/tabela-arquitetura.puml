@@ -1,0 +1,15 @@
+@startsalt
+{
+{T
++ <b>Camada/Pasta</b> | <b>Função</b> | <b>Exemplos no projeto</b>
++ pages | Telas principais do aplicativo | Home, Login, Cadastro, Carrinho, Chat IA
++ widgets | Componentes reutilizáveis de interface | Cards de produto, botões e campos
++ models | Estruturas de dados do app | Produto, Usuário e itens do carrinho
++ services | Regras de comunicação e recursos externos | Serviço da IA e serviços auxiliares
++ database | Persistência local | SQLite para salvar usuários e dados locais
++ theme | Identidade visual | Cores, tema escuro e azul bebê
++ backend_ai | Servidor local da IA | server.dart, .env e integração OpenAI
++ docs | Documentação acadêmica | Requisitos, casos de uso, backlog e diagramas
+}
+}
+@endsalt
